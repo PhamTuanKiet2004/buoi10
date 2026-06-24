@@ -1,0 +1,14 @@
+C:\RiderProject\buoi10\buoi10\bin\Debug\net9.0\buoi10.exe
+C:\RiderProject\buoi10\buoi10\bin\Debug\net9.0\buoi10.deps.json
+C:\RiderProject\buoi10\buoi10\bin\Debug\net9.0\buoi10.runtimeconfig.json
+C:\RiderProject\buoi10\buoi10\bin\Debug\net9.0\buoi10.dll
+C:\RiderProject\buoi10\buoi10\bin\Debug\net9.0\buoi10.pdb
+C:\RiderProject\buoi10\buoi10\obj\Debug\net9.0\buoi10.GeneratedMSBuildEditorConfig.editorconfig
+C:\RiderProject\buoi10\buoi10\obj\Debug\net9.0\buoi10.AssemblyInfoInputs.cache
+C:\RiderProject\buoi10\buoi10\obj\Debug\net9.0\buoi10.AssemblyInfo.cs
+C:\RiderProject\buoi10\buoi10\obj\Debug\net9.0\buoi10.csproj.CoreCompileInputs.cache
+C:\RiderProject\buoi10\buoi10\obj\Debug\net9.0\buoi10.dll
+C:\RiderProject\buoi10\buoi10\obj\Debug\net9.0\refint\buoi10.dll
+C:\RiderProject\buoi10\buoi10\obj\Debug\net9.0\buoi10.pdb
+C:\RiderProject\buoi10\buoi10\obj\Debug\net9.0\buoi10.genruntimeconfig.cache
+C:\RiderProject\buoi10\buoi10\obj\Debug\net9.0\ref\buoi10.dll
